@@ -1,23 +1,23 @@
 {
-  "version": "0.1.18",
+  "version": "0.1.20",
   "core_min": "0.1.11",
-  "notes": "Herdr 0.1.18",
+  "notes": "Herdr 0.1.20",
   "targets": {
     "linux-aarch64": {
-      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.18/herdr-app-linux-aarch64.tar.gz",
-      "sha256": "3bf51505cb1e7d61e63ccdc2655e8819f4b452babead9922fe4bb6fe69e91350"
+      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.20/herdr-app-linux-aarch64.tar.gz",
+      "sha256": "ded27ad7fc1e23932a4db951f42b6b8f7919bd57477fe3cbdc8a2f69922a6ff4"
     },
     "linux-x86_64": {
-      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.18/herdr-app-linux-x86_64.tar.gz",
-      "sha256": "8a11edd79dd40b349f7286cf51910b62e21136daf8f03005a9fd2c4dc5830f83"
+      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.20/herdr-app-linux-x86_64.tar.gz",
+      "sha256": "d52ba97b72b319e0457bccf97489cbea5b636fdbfbf8e50732fb7d17c2bcd2d4"
     },
     "macos-aarch64": {
-      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.18/herdr-app-macos-aarch64.tar.gz",
-      "sha256": "fd646b4a6db2c3e9b4700be7d10153440cb799c960b082d4ab60a5fd63f9372a"
+      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.20/herdr-app-macos-aarch64.tar.gz",
+      "sha256": "1b674decb1bd4b755f9edb946306ea1ea2e5cb8594ffecc1fe9f1b84073e7cfb"
     },
     "windows-x86_64": {
-      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.18/herdr-app-windows-x86_64.tar.gz",
-      "sha256": "e6e78e1bec1f47bd0d94dbc872a5670f4ac9c8f6740210b62365ab8b28f897c1"
+      "url": "https://github.com/EfforiaKnight/herdr-mirror/releases/download/app-v0.1.20/herdr-app-windows-x86_64.tar.gz",
+      "sha256": "f6c44134449aba6faa3c50e06abd109535eaf62af48bc5b9e96565a88aa93327"
     }
   }
 }
